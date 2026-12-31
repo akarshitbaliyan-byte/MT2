@@ -1,0 +1,126 @@
+
+
+.container {
+    width: 90%;
+    margin: 20px auto;
+    border: 3px solid blue;
+    border-radius: 12px;
+   
+}
+
+header {
+    background:navy;
+    color: white;
+    padding: 15px;
+}
+
+header h1 {
+    margin: 0;
+}
+
+.description {
+    background: white;
+    margin: 0;
+    padding: 8px 20px;
+}
+
+.topbar {
+    background: deepskyblue;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+}
+
+.topbar input {
+    padding: 10px;
+    width: 35%;
+    border-radius: 5px;
+}
+
+nav {
+    background: #245581;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    margin: 15px;
+    text-decoration: none;
+}
+
+.hero {
+    background:whitesmoke;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px;
+}
+
+.hero h1 {
+    color: navy;
+    font-size: 36px;
+}
+
+button {
+    background: orange;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 5px;
+}
+
+/* .bags {
+    display: flex;
+    gap: 25px;
+}
+
+.bag {
+    width: 65px;
+    height: 85px;
+    border-radius: 6px;
+    position: relative;
+} */
+
+.bags {
+    display: flex;
+    gap: 25px;
+}
+
+.bag {
+    width: 65px;
+    height: 85px;
+    font-size: 45px;
+    text-align: center;
+    border-radius: 6px;
+}
+
+.bag1 {
+    background-color: orange;
+}
+
+.bag2 {
+    background-color: skyblue;
+}
+
+.bag3 {
+    background-color: tomato;
+}
+
+.bag1 { background: orange; }
+.bag2 { background: skyblue; }
+.bag3 { background: tomato; }
+
+@media (max-width: 600px) {
+    .topbar, .hero {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+}
